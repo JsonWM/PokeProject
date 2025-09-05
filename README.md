@@ -1,3 +1,8 @@
+# This repository is already deployed.
+Here below is the url
+
+https://pokeproject01.netlify.app/
+
 # MyPokeProject
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.3.
