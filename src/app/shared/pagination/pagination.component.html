@@ -1,0 +1,13 @@
+<div class="flex justify-between items-center w-full px-2 sm:px-4 lg:px-8 mt-3 mb-7">
+
+  <button (click)="changePage(1)" [disabled]="activePage() === 1" [class.opacity-50]="activePage() === 1"
+    [routerLink]="[]" [queryParams]="{page:activePage() - 1}" class="btn btn-outline btn-xl text-2xl px-12 py-4">
+    Previous
+  </button>
+  <button [disabled]="activePage() === 30" [class.opacity-50]="activePage() === 30" (click)="changePage(-1)"
+    [routerLink]="[]" [queryParams]="{page:activePage() + 1}" class="btn btn-outline btn-xl text-2xl px-15 py-4">
+    Next
+  </button>
+</div>
+
+
